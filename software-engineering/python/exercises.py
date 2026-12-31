@@ -14,9 +14,24 @@ class Product:
 class Inventory:
     """Manages multiple products."""
 
-    def add_product(self):
-        
+    def __init__(self):
+        self.products = {}
+
+    def add_product(self, prod: Product):
+        if prod.product_id not in self.products:
+            self.products[prod.product_id] = prod
+            print(f"Product {prod.product_id} has been added")
+        else:
+            print("Product already in Inventory\n")
+            
+
+
     
 product1 = Product(1, "Laptop", 1200.00, 5)
 print(product1.name)
 print(product1.total_value())
+
+inventory = Inventory()
+inventory.add_product(product1)
+print("added")
+inventory.add_product(product1)
