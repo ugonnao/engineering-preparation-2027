@@ -88,26 +88,3 @@ class Inventory:
         for prod in self.products.values():
             total_value = total_value + prod.total_value()
         return total_value
-
-
-    
-product1 = Product(1, "Laptop", 1200.00, 5)
-product2 = Product(2, "iPhone", 1000.0, 10)
-product3 = Product(3, "Mouse", 25.0, 5)
-
-
-inventory = Inventory()
-inventory.view_products()
-inventory.add_product(product1)
-inventory.add_product(product2)
-inventory.add_product(product3)
-print(inventory.total_inventory_value())
-
-#inventory.update_quantity(product1.product_id, 10)
-#inventory.update_quantity(301, 10)
-#inventory.update_quantity(1, -10)
-#print(product1.quantity)
-#inventory.update_quantity(product1.product_id, 0)
-#print(product1.quantity)
-# inventory.remove_product(2)
-#inventory.search_product(1)
